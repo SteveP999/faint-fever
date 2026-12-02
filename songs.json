@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "id": "faint-fever-don-t-give-up",
+    "num": "01",
+    "title": "Don't Give Up",
+    "artist": "Faint Fever",
+    "album": "What It Cost",
+    "trackNumber": 1,
+    "albumOrder": 1,
+    "albumCover": "images/covers/faint-fever-what-it-cost-ALBUM-cover.png",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/faint-fever-don-t-give-up-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/hh9g8b3sunmmyo6o1shpq/faint-fever-dont-give-up-MP3-he-Chorus-mastered.mp3?rlkey=17tzucg8zynlj2k384w052huf&st=9528mzir&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
+  }
+]
