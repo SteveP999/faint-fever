@@ -9,13 +9,13 @@
     "albumOrder": 1,
     "albumCover": "images/covers/faint-fever-what-it-cost-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/faint-fever-dont-give-up-1x1-she-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/wvw6a0n97rc36fi4ysn0x/faint-fever-dont-give-up-MP3-she-Chorus-mastered.mp3?rlkey=5ubllmxqvugy5wgzg2ll1dg0g&st=dy9ifaqx&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/wvw6a0n97rc36fi4ysn0x/faint-fever-dont-give-up-MP3-she-Chorus-mastered.mp3?rlkey=5ubllmxqvugy5wgzg2ll1dg0g&st=dy9ifaqx&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -23,5 +23,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "faint-fever-bruises-on-my-memory",
+    "num": "02",
+    "title": "Bruises on my Memory",
+    "artist": "Faint Fever",
+    "album": "What It Cost",
+    "trackNumber": 2,
+    "albumOrder": 2,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/faint-fever-bruises-on-my-memory-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/f7jsbx5vshuv52h33blgf/Faint-Fever-Bruises-on-My-Memory-Humanized-Master.mp3?rlkey=eoravzla410qwohi49n7qiuwh&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/f7jsbx5vshuv52h33blgf/Faint-Fever-Bruises-on-My-Memory-Humanized-Master.mp3?rlkey=eoravzla410qwohi49n7qiuwh&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]
